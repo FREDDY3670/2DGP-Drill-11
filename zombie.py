@@ -61,9 +61,9 @@ class Zombie:
                 Zombie.images['Walk'][int(self.frame)].draw(self.x, self.y, 200, 200)
         else:
             if self.dir < 0:
-                Zombie.images['Walk'][int(self.frame)].composite_draw(0, 'h', self.x, self.y, 100, 100)
+                Zombie.images['Walk'][int(self.frame)].composite_draw(0, 'h', self.x, self.y - 50, 100, 100)
             else:
-                Zombie.images['Walk'][int(self.frame)].draw(self.x, self.y, 100, 100)
+                Zombie.images['Walk'][int(self.frame)].draw(self.x, self.y - 50, 100, 100)
         draw_rectangle(*self.get_bb())
 
     def handle_event(self, event):
