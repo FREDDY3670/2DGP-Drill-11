@@ -64,4 +64,6 @@ class Zombie:
         if group == 'zombie:ball':
             if other.stopped == False:
                 self.hit_count += 1
+                if self.hit_count >= 2:
+                    game_world.remove_object(self)
 
